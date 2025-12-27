@@ -3,29 +3,39 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>معرض أعمالي | Portfolio</title>
-  <link rel="stylesheet" href="steily.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="steily.css">
 </head>
 
 <body>
+
     <header>
-        <h1>MOHAMMED ELFATIH </h1>
+        <h1>MOHAMMED ELFATIH</h1>
         <p>Front-End Developer | Portfolio</p>
     </header>
+
+   
     <nav>
-        <a href="#about">عني</a>
-        <a href="#skills">المهارات</a>
-        <a href="#projects">الأعمال</a>
-        <a href="#contact">تواصل</a>
+        <a href="#about">Abuot</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
     </nav>
+
     <section id="about">
         <h2>نبذة عني</h2>
-        <p style="text-align:center">مطور واجهات أمامية مبتدئ، أعمل بـ HTML و CSS وأسعى لأن أصبح Full Stack Developer.
+        <p style="text-align:center">
+            
+            Engineer Mohammed Elfatih
+<br><br>
+            مطور واجهات أمامية مبتدئ، أعمل بـ HTML و CSS وأسعى لأن أصبح Full Stack Developer.
         </p>
     </section>
+
     <section id="skills" class="light">
-        <h2>المهارات</h2>
+        <h2>Skills</h2>
         <ul>
             <li>HTML</li>
             <li>CSS</li>
@@ -33,37 +43,86 @@
             <li>Git & GitHub</li>
         </ul>
     </section>
+
     <section id="projects">
         <h2>أعمالي</h2>
-        <div class="projects">
-            <div class="card">
-                <h3>موقع تسجيل</h3>
-                <p>.<a href="form.html">نموذج تسجيل بسيط باستخدام HTML.</a></p>
+
+        <!-- card عريضة بالصورة -->
+        <div class="wide-card">
+            <img src="ai-project.jpg" alt="AI Project">
+
+            <div class="wide-card-content">
+                <h3>مشروع الذكاء الاصطناعي</h3>
+                <p>
+                    تصميم واجهة حديثة لمشروع تقني يعتمد على الذكاء الاصطناعي
+                    مع تركيز على البساطة وتجربة المستخدم.
+                
+                </p>
+                <P>
+                C++ -  CSS - HTML - JAVESCRAPET - PYTHON 
+                    
+                </P>
+                <a href="https://moh.gamer.gd">عرض المشروع</a>
             </div>
+        </div>
+
+<div class="card">
+    <div class="card-img">
+        <!-- انت حط الصورة هنا -->
+        <img src="image.jpg" alt="Support Work">
+    </div>
+
+    <div class="card-content">
+        <h3>الدعم الفني</h3>
+        <p>
+            تنفيذ أعمال الدعم الفني، صيانة أجهزة، حل مشاكل الشبكات
+            والبرمجيات باحترافية.
+            <br><br>
+            CCNA - CCNP
+            <br><br>                صيانة الطابعات 
+        </p>
+
+        <a href="#" class="card-btn">عرض التفاصيل</a>
+    </div>
+</div>
+<br>
+
+
+        <!-- كروت عادية -->
+        <div class="projects">
             <div class="card">
                 <h3>Landing Page</h3>
                 <p>صفحة تعريفية متجاوبة.</p>
             </div>
+
+            <div class="card">
+                <h3>نموذج تسجيل</h3>
+                <p><a href="form.html">Form بسيط باستخدام HTML و CSS.</a></p>
+            </div>
+
             <div class="card">
                 <h3>Gallery</h3>
-                <p><a href="photos.html">معرض صور بسيط.</a></p>
+                <p><a href="photos.html">معرض صور بتصميم أنيق.</a></p>
             </div>
         </div>
     </section>
+
+    
     <section id="contact" class="light">
         <h2>تواصل معي</h2>
-        <form action="mesage.html">
+        <form>
             <input type="text" placeholder="الاسم" required>
             <input type="email" placeholder="البريد الإلكتروني" required>
             <textarea placeholder="رسالتك" required></textarea>
             <button type="submit">إرسال</button>
         </form>
     </section>
+
     <footer>
-       <p> <b>Email</b>:  elfatih09951@email.com </p>
-       <br>
+        <p> <b>EMAIL<b> elfatih09951@gmail.com</p>
         <p>© 2025 جميع الحقوق محفوظة</p>
     </footer>
+
 </body>
 
 </html>

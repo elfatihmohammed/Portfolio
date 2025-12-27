@@ -1,4 +1,4 @@
-  * {
+{
       margin: 0;
       padding: 0;
       box-sizing: border-box;
@@ -10,18 +10,25 @@
       color: #333;
   }
 
+   
   header {
-      background: #1e1e2f;
+      background: linear-gradient(135deg, #1e1e2f, #3a3a5f);
       color: #fff;
       text-align: center;
-      padding: 40px 20px;
+      padding: 50px 20px;
   }
 
+   .nav:hover {
+    transform: translateY(-10px);
+}
+
   nav {
-      background: #333;
+      background: #222;
       display: flex;
       justify-content: center;
+      flex-wrap: wrap;
   }
+
 
   nav a {
       color: #fff;
@@ -30,24 +37,26 @@
   }
 
   nav a:hover {
-      background: #555;
+      background: #444;
   }
 
   section {
-      padding: 40px 20px;
-      max-width: 1000px;
+      padding: 50px 20px;
+      max-width: 1100px;
       margin: auto;
   }
 
   section h2 {
-      margin-bottom: 20px;
+      margin-bottom: 30px;
       text-align: center;
+      font-size: 28px;
   }
 
   .light {
       background: #fff;
   }
 
+  /* skills */
   ul {
       list-style: none;
       display: flex;
@@ -59,23 +68,137 @@
       background: #1e1e2f;
       color: #fff;
       margin: 10px;
-      padding: 10px 20px;
-      border-radius: 5px;
+      padding: 12px 25px;
+      border-radius: 30px;
+      font-size: 14px;
   }
 
+  /* ===== wide card ===== */
+  .wide-card {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      background: #fff;
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+      margin-bottom: 50px;
+      flex-wrap: wrap;
+  }
+
+  .wide-card img {
+      width: 380px;
+      max-width: 100%;
+      border-radius: 15px;
+  }
+
+  .wide-card-content {
+      flex: 1;
+  }
+
+  .wide-card-content h3 {
+      font-size: 26px;
+      margin-bottom: 15px;
+  }
+
+  .wide-card-content p {
+      font-size: 15px;
+      line-height: 1.7;
+      color: #555;
+      margin-bottom: 20px;
+  }
+
+  .wide-card-content a {
+      display: inline-block;
+      background: #1e1e2f;
+      color: #fff;
+      padding: 12px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+  }
+
+  .wide-card-content a:hover {
+      background: #333;
+  }
+
+  /* normal cards */
   .projects {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
   }
 
   .card {
       background: #fff;
+      border-radius: 15px;
       padding: 20px;
-      border-radius: 8px;
-      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
   }
 
+  .card h3 {
+      margin-bottom: 10px;
+  }
+
+  .card p {
+      font-size: 14px;
+      color: #555;
+  }
+  
+  /*شغلي هنا  */
+  .card:hover {
+      transform: translateY(-5px);
+  }
+  .card {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+}
+
+  .wide-card:hover {
+      transform: translateY(-5px);
+  }
+
+  .card-img img {
+      width: 250px;
+      height: 200px;
+      object-fit: cover;
+  }
+
+  .card-content {
+      padding: 15px;
+      text-align: right;
+  }
+
+  .card-content h3 {
+      margin-bottom: 10px;
+      color: #333;
+  }
+
+  .card-content p {
+      font-size: 14px;
+      color: #666;
+      line-height: 1.6;
+  }
+
+  .card-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 15px;
+      background: #131414;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 14px;
+  }
+
+  /* contact */
   form {
       max-width: 500px;
       margin: auto;
@@ -86,17 +209,17 @@
   input,
   textarea {
       margin-bottom: 15px;
-      padding: 10px;
-      border-radius: 5px;
+      padding: 12px;
+      border-radius: 8px;
       border: 1px solid #ccc;
   }
 
   button {
       background: #1e1e2f;
       color: #fff;
-      padding: 10px;
+      padding: 12px;
       border: none;
-      border-radius: 5px;
+      border-radius: 25px;
       cursor: pointer;
   }
 
@@ -105,9 +228,11 @@
   }
 
   footer {
-      background: #333;
+      background: #222;
       color: #fff;
       text-align: center;
-      padding: 15px;
+      padding: 20px;
   }
+
+ 
 
