@@ -6,16 +6,16 @@
   }
 
   body {
-      background-color: #f4f4f4;
-      color: #333;
+      background-color: #f4f0f0;
+      color: #3a3939;
   }
 
    
-  header {
-      background: linear-gradient(135deg, #1e1e2f, #3a3a5f);
-      color: #fff;
+  .pro-pro{
+      background: linear-gradient(135deg, #4b4b67, #c6c6d0);
+      color: #ddd8d8;
       text-align: center;
-      padding: 50px 20px;
+      padding: 10px 10px;
   }
 
    .nav:hover {
@@ -25,7 +25,7 @@
   nav {
       background: #222;
       display: flex;
-      justify-content: center;
+      justify-content: left;
       flex-wrap: wrap;
   }
 
